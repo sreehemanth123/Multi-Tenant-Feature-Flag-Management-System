@@ -1,0 +1,36 @@
+{
+  "organizations": [
+    {
+      "id": "org_d9c8c0c7cdadbe57",
+      "name": "Hemanth",
+      "slug": "hemanth",
+      "createdAt": "2026-06-25T08:11:51.496Z"
+    }
+  ],
+  "users": [
+    {
+      "id": "user_c783a7c3d7272982",
+      "name": "Hemanth",
+      "email": "admin@test.com",
+      "passwordHash": "5dfb9d1dab9ec7c15d1a4b4d5b1c6d24:c0836e11296b647bb71245cdab2ced2d8023769158584c3ca27dd139567eaa87",
+      "role": "ORG_ADMIN",
+      "organizationId": "org_d9c8c0c7cdadbe57",
+      "createdAt": "2026-06-25T08:15:04.617Z"
+    }
+  ],
+  "roles": [
+    {
+      "id": "role_super_admin",
+      "name": "SUPER_ADMIN"
+    },
+    {
+      "id": "role_org_admin",
+      "name": "ORG_ADMIN"
+    },
+    {
+      "id": "role_end_user",
+      "name": "END_USER"
+    }
+  ],
+  "featureFlags": []
+}

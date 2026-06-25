@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Organization Admin - Feature Flags</title>
+    <link rel="stylesheet" href="/shared.css">
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="topbar">
+        <div class="brand">
+          <div class="brand-mark">FF</div>
+          <div>
+            <h1>Organization Admin</h1>
+            <p class="muted">Manage feature flags for one organization.</p>
+          </div>
+        </div>
+        <nav class="nav-links">
+          <a class="secondary" href="/super-admin">Super Admin</a>
+          <a class="secondary" href="/user">User</a>
+          <button id="logoutBtn" class="secondary hidden">Logout</button>
+        </nav>
+      </header>
+
+      <section id="authPanel" class="grid">
+        <div class="panel">
+          <h2>Sign Up</h2>
+          <form id="signupForm">
+            <label>
+              Name
+              <input id="signupName" placeholder="Admin name" required>
+            </label>
+            <label>
+              Email
+              <input id="signupEmail" type="email" autocomplete="username" required>
+            </label>
+            <label>
+              Password
+              <input id="signupPassword" type="password" minlength="6" autocomplete="new-password" required>
+            </label>
+            <label>
+              Organization slug
+              <input id="signupOrgSlug" placeholder="acme-corp" required>
+            </label>
+            <button type="submit">Create Admin Account</button>
+          </form>
+          <div id="signupStatus" class="status"></div>
+        </div>
+
+        <div class="panel">
+          <h2>Login</h2>
+          <form id="loginForm">
+            <label>
+              Email
+              <input id="loginEmail" type="email" autocomplete="username" required>
+            </label>
+            <label>
+              Password
+              <input id="loginPassword" type="password" autocomplete="current-password" required>
+            </label>
+            <button type="submit">Login</button>
+          </form>
+          <div id="loginStatus" class="status"></div>
+        </div>
+      </section>
+
+      <section id="appPanel" class="grid hidden">
+        <div class="panel">
+          <h2>Create Feature Flag</h2>
+          <p id="orgContext" class="muted"></p>
+          <form id="flagForm">
+            <label>
+              Feature key
+              <input id="flagKey" placeholder="new-dashboard" required>
+            </label>
+            <label>
+              Description
+              <textarea id="flagDescription" placeholder="Optional note for this flag"></textarea>
+            </label>
+            <label class="checkbox-row">
+              <input id="flagEnabled" type="checkbox">
+              Enabled
+            </label>
+            <button type="submit">Create Feature Flag</button>
+          </form>
+          <div id="flagStatus" class="status"></div>
+        </div>
+
+        <div class="panel">
+          <div class="row">
+            <div>
+              <h2>Feature Flags</h2>
+              <p class="muted">Flags are scoped to your organization.</p>
+            </div>
+            <button id="refreshBtn" class="secondary">Refresh</button>
+          </div>
+          <div id="flagList" class="list"></div>
+        </div>
+      </section>
+    </main>
+
+    <script src="/admin/script.js"></script>
+  </body>
+</html>

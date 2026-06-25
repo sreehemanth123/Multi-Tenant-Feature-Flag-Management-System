@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Super Admin - Feature Flags</title>
+    <link rel="stylesheet" href="/shared.css">
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="topbar">
+        <div class="brand">
+          <div class="brand-mark">FF</div>
+          <div>
+            <h1>Super Admin</h1>
+            <p class="muted">Create and view customer organizations.</p>
+          </div>
+        </div>
+        <nav class="nav-links">
+          <a class="secondary" href="/admin">Admin</a>
+          <a class="secondary" href="/user">User</a>
+          <button id="logoutBtn" class="secondary hidden">Logout</button>
+        </nav>
+      </header>
+
+      <section id="loginPanel" class="panel">
+        <h2>Login</h2>
+        <form id="loginForm">
+          <label>
+            Email
+            <input id="email" type="email" value="super@byepo.com" autocomplete="username" required>
+          </label>
+          <label>
+            Password
+            <input id="password" type="password" value="super123" autocomplete="current-password" required>
+          </label>
+          <button type="submit">Login</button>
+        </form>
+        <div id="loginStatus" class="status"></div>
+      </section>
+
+      <section id="appPanel" class="grid hidden">
+        <div class="panel">
+          <h2>Create Organization</h2>
+          <form id="orgForm">
+            <label>
+              Organization name
+              <input id="orgName" placeholder="Acme Corp" required>
+            </label>
+            <label>
+              Slug
+              <input id="orgSlug" placeholder="acme-corp">
+            </label>
+            <button type="submit">Create Organization</button>
+          </form>
+          <div id="orgStatus" class="status"></div>
+        </div>
+
+        <div class="panel">
+          <div class="row">
+            <div>
+              <h2>Organizations</h2>
+              <p class="muted">Use the slug when an organization admin signs up.</p>
+            </div>
+            <button id="refreshBtn" class="secondary">Refresh</button>
+          </div>
+          <div id="orgList" class="list"></div>
+        </div>
+      </section>
+    </main>
+
+    <script src="/super-admin/script.js"></script>
+  </body>
+</html>

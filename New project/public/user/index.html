@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>End User - Feature Flags</title>
+    <link rel="stylesheet" href="/shared.css">
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="topbar">
+        <div class="brand">
+          <div class="brand-mark">FF</div>
+          <div>
+            <h1>End User</h1>
+            <p class="muted">Check whether a feature is enabled for an organization.</p>
+          </div>
+        </div>
+        <nav class="nav-links">
+          <a class="secondary" href="/super-admin">Super Admin</a>
+          <a class="secondary" href="/admin">Admin</a>
+        </nav>
+      </header>
+
+      <section class="grid">
+        <div class="panel">
+          <h2>Feature Check</h2>
+          <form id="checkForm">
+            <label>
+              Organization slug
+              <input id="organizationSlug" placeholder="acme-corp" required>
+            </label>
+            <label>
+              Feature key
+              <input id="featureKey" placeholder="new-dashboard" required>
+            </label>
+            <button type="submit">Check Feature</button>
+          </form>
+          <div id="status" class="status"></div>
+        </div>
+
+        <div class="panel">
+          <h2>Result</h2>
+          <div id="result" class="result-box">
+            <p class="muted">Submit a feature key to see its current state.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="/user/script.js"></script>
+  </body>
+</html>

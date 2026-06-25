@@ -1,0 +1,17 @@
+{
+  "name": "multi-tenant-feature-flags",
+  "version": "1.0.0",
+  "description": "Multi-tenant feature flag management system assignment",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "node backend/server.js"
+  },
+  "keywords": [
+    "feature-flags",
+    "multi-tenant",
+    "node"
+  ],
+  "author": "",
+  "license": "MIT"
+}
