@@ -122,16 +122,3 @@ Screenshots are available in the `screenshots` folder.
 ![Organization Admin](screenshots/admin.png)
 
 ![End User](screenshots/user.png)
-
-## GitHub Upload Steps
-
-```powershell
-git init
-git add .
-git commit -m "Initial feature flag management system"
-git branch -M main
-git remote add origin YOUR_GITHUB_REPOSITORY_URL
-git push -u origin main
-```
-
-Replace `YOUR_GITHUB_REPOSITORY_URL` with your GitHub repository link.
